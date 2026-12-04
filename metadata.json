@@ -1,0 +1,6 @@
+{
+  "name": "CineForge",
+  "description": "Local-first AI video creation studio and multi-track timeline editor with bring-your-own API keys, local inference server support, hardware export with C2PA credentials, and built-in Gemini prompt assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

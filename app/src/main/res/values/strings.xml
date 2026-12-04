@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">CineForge</string>
+    <string name="tagline_zero_sub">Local-first AI video studio • Zero subscriptions • Bring your own keys or local models</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Studio</string>
+    <string name="nav_generate">Generate</string>
+    <string name="nav_editor">Editor</string>
+    <string name="nav_export">Export</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Studio Hub -->
+    <string name="studio_title">CineForge Studio</string>
+    <string name="studio_new_project">New Project</string>
+    <string name="studio_import_json">Import JSON</string>
+    <string name="studio_open_editor">Open Editor</string>
+    <string name="studio_continuity_bible">Continuity Bible</string>
+    <string name="studio_crash_recovery_title">Unsaved Autosave Snapshot Detected</string>
+    <string name="studio_crash_recovery_restore">Restore Snapshot</string>
+    <string name="studio_crash_recovery_dismiss">Dismiss</string>
+    <string name="studio_empty_projects">No projects yet. Create a 24 fps cinematic sequence or import a .cineforge.json file.</string>
+
+    <!-- AI Generation -->
+    <string name="gen_title">AI Video Generator</string>
+    <string name="gen_prompt_label">Scene Prompt</string>
+    <string name="gen_prompt_hint">Describe subject, lighting, camera movement, lens, and atmosphere…</string>
+    <string name="gen_negative_prompt_label">Negative Prompt</string>
+    <string name="gen_keep_original_prompt">Keep original prompt unchanged</string>
+    <string name="gen_expand_gemini">Expand with Gemini</string>
+    <string name="gen_expanding">Expanding shot description…</string>
+    <string name="gen_enqueue_button">Add to Generation Queue</string>
+    <string name="gen_face_consent_label">I confirm I have explicit consent from any real person depicted in this uploaded image (session-only flag, never stored).</string>
+    <string name="gen_likeness_warning">Warning: This prompt appears to reference a real person\'s likeness. Verify rights and consent before generating.</string>
+    <string name="gen_safety_blocked">Blocked by safety policy: Requests depicting real identifiable public figures in sexual, violent, or defamatory contexts are prohibited.</string>
+    <string name="gen_queue_title">Batch Generation Queue</string>
+    <string name="gen_queue_empty">Queue is idle. Enqueue text-to-video, image-to-video, or video-to-video jobs above.</string>
+
+    <!-- Timeline Editor -->
+    <string name="editor_undo">Undo</string>
+    <string name="editor_redo">Redo</string>
+    <string name="editor_add_track">Add Track</string>
+    <string name="editor_import_media">Import Clip</string>
+    <string name="editor_proxy_mode">Proxy 60fps</string>
+    <string name="editor_safe_guides">Safe Guides</string>
+    <string name="editor_before_after">Split View</string>
+    <string name="editor_autosaved">Autosaved locally</string>
+
+    <!-- Export -->
+    <string name="export_title">Export &amp; Content Credentials</string>
+    <string name="export_start_render">Add to Render Queue</string>
+    <string name="export_c2pa_notice">C2PA Content Credentials provenance manifest is automatically embedded on every AI-generated export.</string>
+    <string name="export_ai_label_toggle">Burn visible \"AI-Generated\" label</string>
+    <string name="export_json_project">Export Open JSON (.cineforge.json)</string>
+    <string name="export_subtitles_srt">Export Subtitles (SRT)</string>
+    <string name="export_subtitles_vtt">Export Subtitles (VTT)</string>
+
+    <!-- Settings & Responsible Use -->
+    <string name="settings_title">Providers, Vault &amp; Safety</string>
+    <string name="settings_cost_model_title">Transparent Free &amp; Open Cost Model</string>
+    <string name="settings_cost_model_body">CineForge is completely free with no subscriptions, no artificial usage caps, no watermarks, and no telemetry without opt-in consent. Cloud generation costs are billed directly by your chosen provider using your own API key, or run free on your own local GPU hardware.</string>
+    <string name="settings_privacy_pledge">Local-first guarantee: CineForge never transmits your media, prompts, or API keys to any server you have not explicitly chosen.</string>
+    <string name="settings_report_title">Report a Shared Project or Abuse</string>
+    <string name="settings_report_submit">Submit Local Policy Report</string>
+</resources>
